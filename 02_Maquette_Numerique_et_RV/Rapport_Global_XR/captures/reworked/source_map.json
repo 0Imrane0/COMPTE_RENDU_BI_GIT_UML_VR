@@ -1,0 +1,57 @@
+﻿[
+    {
+        "source":  "AHMED_BENAHMED_reports_package_2026-05-31\\maquette_numerique_report\\github_ahmed_report\\figures\\capture_01.png",
+        "output":  "captures\\reworked\\git_init_reworked.png",
+        "title":  "Git - initialisation du depot"
+    },
+    {
+        "source":  "AHMED_BENAHMED_reports_package_2026-05-31\\maquette_numerique_report\\github_ahmed_report\\figures\\capture_05.png",
+        "output":  "captures\\reworked\\git_status_staging_reworked.png",
+        "title":  "Git - suivi et staging"
+    },
+    {
+        "source":  "AHMED_BENAHMED_reports_package_2026-05-31\\maquette_numerique_report\\github_ahmed_report\\figures\\capture_29.png",
+        "output":  "captures\\reworked\\git_branching_ecommerce_reworked.png",
+        "title":  "Git - branches feature/develop"
+    },
+    {
+        "source":  "AHMED_BENAHMED_reports_package_2026-05-31\\maquette_numerique_report\\github_ahmed_report\\figures\\capture_35.png",
+        "output":  "captures\\reworked\\git_conflict_resolution_reworked.png",
+        "title":  "Git - resolution de conflit"
+    },
+    {
+        "source":  "AHMED_BENAHMED_reports_package_2026-05-31\\Tp_images\\unity_ahmed\\report\\figures\\capture_01.png",
+        "output":  "captures\\reworked\\unity_scene_textures_reworked.png",
+        "title":  "Unity - scene et textures"
+    },
+    {
+        "source":  "AHMED_BENAHMED_reports_package_2026-05-31\\Tp_images\\unity_ahmed\\report\\figures\\capture_05.png",
+        "output":  "captures\\reworked\\unity_scripts_reworked.png",
+        "title":  "Unity - scripts de controle"
+    },
+    {
+        "source":  "AHMED_BENAHMED_reports_package_2026-05-31\\Tp_images\\unity_ahmed\\report\\figures\\capture_06.png",
+        "output":  "captures\\reworked\\unity_runtime_debug_reworked.png",
+        "title":  "Unity - execution et debug"
+    },
+    {
+        "source":  "AHMED_BENAHMED_reports_package_2026-05-31\\maquette_numerique_report\\uml_ahmed_report\\figures\\ecommerce_usecase.png",
+        "output":  "captures\\reworked\\uml_ecommerce_usecase_reworked.png",
+        "title":  "UML - cas d utilisation e-commerce"
+    },
+    {
+        "source":  "AHMED_BENAHMED_reports_package_2026-05-31\\maquette_numerique_report\\uml_ahmed_report\\figures\\ecommerce_classes.png",
+        "output":  "captures\\reworked\\uml_ecommerce_classes_reworked.png",
+        "title":  "UML - diagramme de classes e-commerce"
+    },
+    {
+        "source":  "AHMED_BENAHMED_reports_package_2026-05-31\\maquette_numerique_report\\uml_ahmed_report\\figures\\university_classes.png",
+        "output":  "captures\\reworked\\uml_university_classes_reworked.png",
+        "title":  "UML - classes gestion universitaire"
+    },
+    {
+        "source":  "AHMED_BENAHMED_reports_package_2026-05-31\\maquette_numerique_report\\uml_ahmed_report\\figures\\hotel_sequence.png",
+        "output":  "captures\\reworked\\uml_hotel_sequence_reworked.png",
+        "title":  "UML - sequence reservation hotel"
+    }
+]
